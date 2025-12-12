@@ -39049,74 +39049,6 @@ Transform:
   - {fileID: 6175339547917548665}
   m_Father: {fileID: 543450653342356337}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &765149687
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 765149690}
-  - component: {fileID: 765149689}
-  - component: {fileID: 765149688}
-  m_Layer: 0
-  m_Name: EventSystem
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &765149688
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 765149687}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4f231c4fb786f3946a6b90b886c48677, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_SendPointerHoverToParent: 1
-  m_HorizontalAxis: Horizontal
-  m_VerticalAxis: Vertical
-  m_SubmitButton: Submit
-  m_CancelButton: Cancel
-  m_InputActionsPerSecond: 10
-  m_RepeatDelay: 0.5
-  m_ForceModuleActive: 0
---- !u!114 &765149689
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 765149687}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 76c392e42b5098c458856cdf6ecaaaa1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_FirstSelected: {fileID: 0}
-  m_sendNavigationEvents: 1
-  m_DragThreshold: 10
---- !u!4 &765149690
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 765149687}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &823726559
 GameObject:
   m_ObjectHideFlags: 0
@@ -107451,6 +107383,472 @@ MonoBehaviour:
   m_LightCookieSize: {x: 1, y: 1}
   m_LightCookieOffset: {x: 0, y: 0}
   m_SoftShadowQuality: 0
+--- !u!1001 &1905501777
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 543450653342356337}
+    m_Modifications:
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: mainCam
+      value: 
+      objectReference: {fileID: 841138704}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: aorticValve
+      value: 
+      objectReference: {fileID: 493430987}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: mitralValve
+      value: 
+      objectReference: {fileID: 853145489263163357}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: leftVentricle
+      value: 
+      objectReference: {fileID: 1566952032844300702}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: tricuspidValve
+      value: 
+      objectReference: {fileID: 8062192199135036002}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: leftVentricleAnimator
+      value: 
+      objectReference: {fileID: 8996919646633762717}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: bloodFlows.Array.data[0]
+      value: 
+      objectReference: {fileID: 823726563}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: bloodFlows.Array.data[1]
+      value: 
+      objectReference: {fileID: 223122296}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: bloodFlows.Array.data[2]
+      value: 
+      objectReference: {fileID: 1036826067}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: bloodFlows.Array.data[3]
+      value: 
+      objectReference: {fileID: 1089371775}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: bloodFlows.Array.data[4]
+      value: 
+      objectReference: {fileID: 2065548063}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: bloodFlows.Array.data[5]
+      value: 
+      objectReference: {fileID: 1195798910}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: bloodFlows.Array.data[6]
+      value: 
+      objectReference: {fileID: 132095745}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: bloodFlows.Array.data[7]
+      value: 
+      objectReference: {fileID: 1520350199}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: bloodFlows.Array.data[8]
+      value: 
+      objectReference: {fileID: 514472657}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: bloodFlows.Array.data[9]
+      value: 
+      objectReference: {fileID: 1358117298}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: bloodFlows.Array.data[10]
+      value: 
+      objectReference: {fileID: 1311459681}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: heartMeshes.Array.data[0]
+      value: 
+      objectReference: {fileID: 623206079970524967}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: heartMeshes.Array.data[1]
+      value: 
+      objectReference: {fileID: 2363987429577090841}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: heartMeshes.Array.data[2]
+      value: 
+      objectReference: {fileID: 8332883263145543181}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: heartMeshes.Array.data[3]
+      value: 
+      objectReference: {fileID: 864355470915883393}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: heartMeshes.Array.data[4]
+      value: 
+      objectReference: {fileID: 6623915231156879697}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: heartMeshes.Array.data[5]
+      value: 
+      objectReference: {fileID: 4621262626728136678}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: heartMeshes.Array.data[6]
+      value: 
+      objectReference: {fileID: 3077327057450498060}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: heartMeshes.Array.data[7]
+      value: 
+      objectReference: {fileID: 8822445478335323964}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: heartMeshes.Array.data[8]
+      value: 
+      objectReference: {fileID: 4694835183364889263}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: bloodFlowsRestore.Array.data[0]
+      value: 
+      objectReference: {fileID: 823726563}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: bloodFlowsRestore.Array.data[1]
+      value: 
+      objectReference: {fileID: 223122296}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: bloodFlowsRestore.Array.data[2]
+      value: 
+      objectReference: {fileID: 1036826067}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: bloodFlowsRestore.Array.data[3]
+      value: 
+      objectReference: {fileID: 1089371775}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: bloodFlowsRestore.Array.data[4]
+      value: 
+      objectReference: {fileID: 2065548063}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: bloodFlowsRestore.Array.data[5]
+      value: 
+      objectReference: {fileID: 1195798910}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: bloodFlowsRestore.Array.data[6]
+      value: 
+      objectReference: {fileID: 132095745}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: bloodFlowsRestore.Array.data[7]
+      value: 
+      objectReference: {fileID: 1520350199}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: bloodFlowsRestore.Array.data[8]
+      value: 
+      objectReference: {fileID: 514472657}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: bloodFlowsRestore.Array.data[9]
+      value: 
+      objectReference: {fileID: 1358117298}
+    - target: {fileID: 261413154195652326, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: bloodFlowsRestore.Array.data[10]
+      value: 
+      objectReference: {fileID: 1311459681}
+    - target: {fileID: 5863695350682445963, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: leftAtriumAnimator
+      value: 
+      objectReference: {fileID: 8674493323445121154}
+    - target: {fileID: 5863695350682445963, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: rightAtriumAnimator
+      value: 
+      objectReference: {fileID: 8284004562706856640}
+    - target: {fileID: 5863695350682445963, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: rightAtriumRenderer
+      value: 
+      objectReference: {fileID: 623206079970524967}
+    - target: {fileID: 5863695350682445963, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: leftVentricleAnimator
+      value: 
+      objectReference: {fileID: 8996919646633762717}
+    - target: {fileID: 5863695350682445963, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: allFlows.Array.data[0]
+      value: 
+      objectReference: {fileID: 823726563}
+    - target: {fileID: 5863695350682445963, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: allFlows.Array.data[1]
+      value: 
+      objectReference: {fileID: 223122296}
+    - target: {fileID: 5863695350682445963, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: allFlows.Array.data[2]
+      value: 
+      objectReference: {fileID: 1036826067}
+    - target: {fileID: 5863695350682445963, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: allFlows.Array.data[3]
+      value: 
+      objectReference: {fileID: 1089371775}
+    - target: {fileID: 5863695350682445963, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: allFlows.Array.data[4]
+      value: 
+      objectReference: {fileID: 2065548063}
+    - target: {fileID: 5863695350682445963, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: allFlows.Array.data[5]
+      value: 
+      objectReference: {fileID: 1195798910}
+    - target: {fileID: 5863695350682445963, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: allFlows.Array.data[6]
+      value: 
+      objectReference: {fileID: 132095745}
+    - target: {fileID: 5863695350682445963, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: allFlows.Array.data[7]
+      value: 
+      objectReference: {fileID: 1520350199}
+    - target: {fileID: 5863695350682445963, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: allFlows.Array.data[8]
+      value: 
+      objectReference: {fileID: 514472657}
+    - target: {fileID: 5863695350682445963, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: allFlows.Array.data[9]
+      value: 
+      objectReference: {fileID: 1358117298}
+    - target: {fileID: 5863695350682445963, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: allFlows.Array.data[10]
+      value: 
+      objectReference: {fileID: 1311459681}
+    - target: {fileID: 6264894884198550026, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: SANode
+      value: 
+      objectReference: {fileID: 3102533124493776544}
+    - target: {fileID: 6264894884198550026, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: mainCam
+      value: 
+      objectReference: {fileID: 841138704}
+    - target: {fileID: 6264894884198550026, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: leftAtrium
+      value: 
+      objectReference: {fileID: 8674493323445121152}
+    - target: {fileID: 6264894884198550026, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: rightAtrium
+      value: 
+      objectReference: {fileID: 2035130160325804739}
+    - target: {fileID: 6264894884198550026, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: leftVentricle
+      value: 
+      objectReference: {fileID: 1566952032844300702}
+    - target: {fileID: 6264894884198550026, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: leftAtriumAnimator
+      value: 
+      objectReference: {fileID: 8674493323445121154}
+    - target: {fileID: 6264894884198550026, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: rightAtriumAnimator
+      value: 
+      objectReference: {fileID: 8284004562706856640}
+    - target: {fileID: 6264894884198550026, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: leftVentricleAnimator
+      value: 
+      objectReference: {fileID: 8996919646633762717}
+    - target: {fileID: 6264894884198550026, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: allFlows.Array.data[0]
+      value: 
+      objectReference: {fileID: 823726563}
+    - target: {fileID: 6264894884198550026, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: allFlows.Array.data[1]
+      value: 
+      objectReference: {fileID: 223122296}
+    - target: {fileID: 6264894884198550026, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: allFlows.Array.data[2]
+      value: 
+      objectReference: {fileID: 1036826067}
+    - target: {fileID: 6264894884198550026, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: allFlows.Array.data[3]
+      value: 
+      objectReference: {fileID: 1089371775}
+    - target: {fileID: 6264894884198550026, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: allFlows.Array.data[4]
+      value: 
+      objectReference: {fileID: 2065548063}
+    - target: {fileID: 6264894884198550026, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: allFlows.Array.data[5]
+      value: 
+      objectReference: {fileID: 1195798910}
+    - target: {fileID: 6264894884198550026, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: allFlows.Array.data[6]
+      value: 
+      objectReference: {fileID: 132095745}
+    - target: {fileID: 6264894884198550026, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: allFlows.Array.data[7]
+      value: 
+      objectReference: {fileID: 1520350199}
+    - target: {fileID: 6264894884198550026, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: allFlows.Array.data[8]
+      value: 
+      objectReference: {fileID: 514472657}
+    - target: {fileID: 6264894884198550026, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: allFlows.Array.data[9]
+      value: 
+      objectReference: {fileID: 1358117298}
+    - target: {fileID: 6264894884198550026, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: allFlows.Array.data[10]
+      value: 
+      objectReference: {fileID: 1311459681}
+    - target: {fileID: 7289830492785067132, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: m_Name
+      value: Agentic 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7649404958402967205, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7649404958402967205, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7649404958402967205, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7649404958402967205, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7649404958402967205, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7649404958402967205, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7649404958402967205, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7649404958402967205, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7649404958402967205, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7649404958402967205, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8968169492229297815, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: LeftAtrium
+      value: 
+      objectReference: {fileID: 8674493323445121152}
+    - target: {fileID: 8968169492229297815, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: LA_Animator
+      value: 
+      objectReference: {fileID: 8674493323445121154}
+    - target: {fileID: 8968169492229297815, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: LV_Animator
+      value: 
+      objectReference: {fileID: 8996919646633762717}
+    - target: {fileID: 8968169492229297815, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: RA_Animator
+      value: 
+      objectReference: {fileID: 8284004562706856640}
+    - target: {fileID: 8968169492229297815, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: RV_Animator
+      value: 
+      objectReference: {fileID: 8332883263145543183}
+    - target: {fileID: 8968169492229297815, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: RightAtrium
+      value: 
+      objectReference: {fileID: 2035130160325804739}
+    - target: {fileID: 8968169492229297815, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: LeftVentricle
+      value: 
+      objectReference: {fileID: 1566952032844300702}
+    - target: {fileID: 8968169492229297815, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: RightVentricle
+      value: 
+      objectReference: {fileID: 6697428545708607998}
+    - target: {fileID: 8968169492229297815, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: LA_Blood.Array.data[0]
+      value: 
+      objectReference: {fileID: 1036826067}
+    - target: {fileID: 8968169492229297815, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: LA_Blood.Array.data[1]
+      value: 
+      objectReference: {fileID: 2065548063}
+    - target: {fileID: 8968169492229297815, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: LV_Blood.Array.data[0]
+      value: 
+      objectReference: {fileID: 1036826067}
+    - target: {fileID: 8968169492229297815, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: LV_Blood.Array.data[1]
+      value: 
+      objectReference: {fileID: 1089371775}
+    - target: {fileID: 8968169492229297815, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: LV_Blood.Array.data[2]
+      value: 
+      objectReference: {fileID: 1358117298}
+    - target: {fileID: 8968169492229297815, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: RA_Blood.Array.data[0]
+      value: 
+      objectReference: {fileID: 823726563}
+    - target: {fileID: 8968169492229297815, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: RA_Blood.Array.data[1]
+      value: 
+      objectReference: {fileID: 223122296}
+    - target: {fileID: 8968169492229297815, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: RV_Blood.Array.data[0]
+      value: 
+      objectReference: {fileID: 1195798910}
+    - target: {fileID: 8968169492229297815, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: RV_Blood.Array.data[1]
+      value: 
+      objectReference: {fileID: 132095745}
+    - target: {fileID: 8968169492229297815, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: RV_Blood.Array.data[2]
+      value: 
+      objectReference: {fileID: 1520350199}
+    - target: {fileID: 8968169492229297815, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: RV_Blood.Array.data[3]
+      value: 
+      objectReference: {fileID: 514472657}
+    - target: {fileID: 8968169492229297815, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: RV_Blood.Array.data[4]
+      value: 
+      objectReference: {fileID: 132095745}
+    - target: {fileID: 9064972169681611810, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: mainCam
+      value: 
+      objectReference: {fileID: 841138704}
+    - target: {fileID: 9064972169681611810, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: LeftVentricle
+      value: 
+      objectReference: {fileID: 1566952032844300702}
+    - target: {fileID: 9064972169681611810, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: RightVentricle
+      value: 
+      objectReference: {fileID: 6697428545708607998}
+    - target: {fileID: 9064972169681611810, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: leftVentricleAnimator
+      value: 
+      objectReference: {fileID: 8996919646633762717}
+    - target: {fileID: 9064972169681611810, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: rightVentricleAnimator
+      value: 
+      objectReference: {fileID: 8332883263145543183}
+    - target: {fileID: 9064972169681611810, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: allBloodFlows.Array.data[0]
+      value: 
+      objectReference: {fileID: 823726563}
+    - target: {fileID: 9064972169681611810, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: allBloodFlows.Array.data[1]
+      value: 
+      objectReference: {fileID: 223122296}
+    - target: {fileID: 9064972169681611810, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: allBloodFlows.Array.data[2]
+      value: 
+      objectReference: {fileID: 1195798910}
+    - target: {fileID: 9064972169681611810, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: allBloodFlows.Array.data[3]
+      value: 
+      objectReference: {fileID: 132095745}
+    - target: {fileID: 9064972169681611810, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+      propertyPath: allBloodFlows.Array.data[4]
+      value: 
+      objectReference: {fileID: 1520350199}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+--- !u!4 &1905501778 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7649404958402967205, guid: 9b57923d3c038264b9c194a849cdc528, type: 3}
+  m_PrefabInstance: {fileID: 1905501777}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2065548059
 GameObject:
   m_ObjectHideFlags: 0
@@ -117371,6 +117769,7 @@ Transform:
   - {fileID: 759366144}
   - {fileID: 2807790369127639678}
   - {fileID: 903739090}
+  - {fileID: 1905501778}
   m_Father: {fileID: 519940121}
   m_LocalEulerAnglesHint: {x: 90, y: 0, z: -180}
 --- !u!4 &615267044950160159
@@ -120128,4 +120527,3 @@ SceneRoots:
   - {fileID: 841138705}
   - {fileID: 1662634346}
   - {fileID: 519940121}
-  - {fileID: 765149690}
