@@ -153650,6 +153650,11 @@ ParticleSystem:
         m_PostInfinity: 2
         m_RotationOrder: 4
     vectorLabel1_3: W
+--- !u!4 &1476654388 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8338279293614593360, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+  m_PrefabInstance: {fileID: 1504882987}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1480011767
 GameObject:
   m_ObjectHideFlags: 0
@@ -158580,6 +158585,131 @@ ParticleSystem:
         m_PostInfinity: 2
         m_RotationOrder: 4
     vectorLabel1_3: W
+--- !u!1001 &1504882987
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 543450653342356337}
+    m_Modifications:
+    - target: {fileID: 1723226108660953642, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -313
+      objectReference: {fileID: 0}
+    - target: {fileID: 1723226108660953642, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -151
+      objectReference: {fileID: 0}
+    - target: {fileID: 1870961138635826510, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -309
+      objectReference: {fileID: 0}
+    - target: {fileID: 1870961138635826510, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -194
+      objectReference: {fileID: 0}
+    - target: {fileID: 4367032255926055387, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+      propertyPath: m_Name
+      value: RLpart1 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5435941480743892929, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+      propertyPath: heartModel
+      value: 
+      objectReference: {fileID: 543450653342356337}
+    - target: {fileID: 5435941480743892929, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+      propertyPath: bloodParticles.Array.data[0]
+      value: 
+      objectReference: {fileID: 823726563}
+    - target: {fileID: 5435941480743892929, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+      propertyPath: bloodParticles.Array.data[1]
+      value: 
+      objectReference: {fileID: 223122296}
+    - target: {fileID: 5435941480743892929, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+      propertyPath: bloodParticles.Array.data[2]
+      value: 
+      objectReference: {fileID: 1036826067}
+    - target: {fileID: 5435941480743892929, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+      propertyPath: bloodParticles.Array.data[3]
+      value: 
+      objectReference: {fileID: 1089371775}
+    - target: {fileID: 5435941480743892929, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+      propertyPath: bloodParticles.Array.data[4]
+      value: 
+      objectReference: {fileID: 2065548063}
+    - target: {fileID: 5435941480743892929, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+      propertyPath: bloodParticles.Array.data[5]
+      value: 
+      objectReference: {fileID: 1195798910}
+    - target: {fileID: 5435941480743892929, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+      propertyPath: bloodParticles.Array.data[6]
+      value: 
+      objectReference: {fileID: 132095745}
+    - target: {fileID: 5435941480743892929, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+      propertyPath: bloodParticles.Array.data[7]
+      value: 
+      objectReference: {fileID: 1520350199}
+    - target: {fileID: 5435941480743892929, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+      propertyPath: bloodParticles.Array.data[8]
+      value: 
+      objectReference: {fileID: 514472657}
+    - target: {fileID: 5435941480743892929, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+      propertyPath: bloodParticles.Array.data[9]
+      value: 
+      objectReference: {fileID: 1358117298}
+    - target: {fileID: 5435941480743892929, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+      propertyPath: bloodParticles.Array.data[10]
+      value: 
+      objectReference: {fileID: 1311459681}
+    - target: {fileID: 5435941480743892929, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+      propertyPath: bloodParticles.Array.data[11]
+      value: 
+      objectReference: {fileID: 1346334660}
+    - target: {fileID: 8338279293614593360, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8338279293614593360, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8338279293614593360, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8338279293614593360, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8338279293614593360, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8338279293614593360, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8338279293614593360, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8338279293614593360, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8338279293614593360, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8338279293614593360, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
 --- !u!1 &1520350195
 GameObject:
   m_ObjectHideFlags: 0
@@ -238775,6 +238905,7 @@ Transform:
   - {fileID: 903739090}
   - {fileID: 1905501778}
   - {fileID: 1525609885}
+  - {fileID: 1476654388}
   m_Father: {fileID: 519940121}
   m_LocalEulerAnglesHint: {x: 90, y: 0, z: -180}
 --- !u!4 &615267044950160159
