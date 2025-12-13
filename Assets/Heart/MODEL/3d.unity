@@ -99681,6 +99681,22 @@ PrefabInstance:
       propertyPath: m_Name
       value: NEURAL
       objectReference: {fileID: 0}
+    - target: {fileID: 615547030543681959, guid: e1a56a451f0bde848af66738e5ac65ff, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -347
+      objectReference: {fileID: 0}
+    - target: {fileID: 615547030543681959, guid: e1a56a451f0bde848af66738e5ac65ff, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 97
+      objectReference: {fileID: 0}
+    - target: {fileID: 928488311536063251, guid: e1a56a451f0bde848af66738e5ac65ff, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -345
+      objectReference: {fileID: 0}
+    - target: {fileID: 928488311536063251, guid: e1a56a451f0bde848af66738e5ac65ff, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 23
+      objectReference: {fileID: 0}
     - target: {fileID: 2325198122068171725, guid: e1a56a451f0bde848af66738e5ac65ff, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -99720,6 +99736,14 @@ PrefabInstance:
     - target: {fileID: 2325198122068171725, guid: e1a56a451f0bde848af66738e5ac65ff, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3123219614136164811, guid: e1a56a451f0bde848af66738e5ac65ff, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -347
+      objectReference: {fileID: 0}
+    - target: {fileID: 3123219614136164811, guid: e1a56a451f0bde848af66738e5ac65ff, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 61
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -158657,19 +158681,19 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1723226108660953642, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -313
+      value: -340
       objectReference: {fileID: 0}
     - target: {fileID: 1723226108660953642, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -151
+      value: -15
       objectReference: {fileID: 0}
     - target: {fileID: 1870961138635826510, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -309
+      value: -339
       objectReference: {fileID: 0}
     - target: {fileID: 1870961138635826510, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -194
+      value: -56
       objectReference: {fileID: 0}
     - target: {fileID: 4367032255926055387, guid: 7857f62434ca1fa4ea19d2f0f77d83d6, type: 3}
       propertyPath: m_Name
@@ -163783,6 +163807,22 @@ PrefabInstance:
       propertyPath: bloodFlowParticles.Array.data[11]
       value: 
       objectReference: {fileID: 1346334660}
+    - target: {fileID: 1408914136207617488, guid: f8e38bca8195bee4ab2e277fb502cd8b, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 319.795
+      objectReference: {fileID: 0}
+    - target: {fileID: 1408914136207617488, guid: f8e38bca8195bee4ab2e277fb502cd8b, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: -1029.718
+      objectReference: {fileID: 0}
+    - target: {fileID: 1408914136207617488, guid: f8e38bca8195bee4ab2e277fb502cd8b, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 214
+      objectReference: {fileID: 0}
+    - target: {fileID: 1408914136207617488, guid: f8e38bca8195bee4ab2e277fb502cd8b, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -216.89
+      objectReference: {fileID: 0}
     - target: {fileID: 1416069422941087443, guid: f8e38bca8195bee4ab2e277fb502cd8b, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
       value: 5
